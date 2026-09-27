@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=MOUSTAFA%20OUTERGA&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%7C%20YouCode%20UM6P&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%F0%9F%9A%80;Laravel+%7C+ASP.NET+Core+%7C+React+%7C+Python;WhatsApp+Recruitment+Bot+%7C+RAG+%7C+Gemini;Building+Performant+%26+Scalable+Web+Apps;Open+to+PFA+Internship+%E2%80%94+May+2026+%F0%9F%87%B2%F0%9F%87%A6" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%F0%9F%9A%80;Laravel+%7C+ASP.NET+Core+%7C+React+%7C+Python;WhatsApp+Recruitment+Bot+%7C+RAG+%7C+Gemini;Building+Performant+%26+Scalable+Web+Apps;Open+to+PFE+Internship+%E2%80%94+October+2026+%F0%9F%87%B2%F0%9F%87%A6" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -25,7 +25,7 @@ const moustafa: Developer = {
   location:    "Nador, Morocco 🇲🇦",
   email:       "outergamoustafa@gmail.com",
   phone:       "+212 650 13 79 11",
-  looking_for: "Freelance 🎯",
+  looking_for: "Stage or job or Freelance 🎯",
   passions:    ["Web Architecture", "Clean Code", "RESTful APIs", "AI / RAG"],
   languages:   ["Tamazight", "Arabic", "French", "English"],
 };
@@ -209,6 +209,6 @@ const moustafa: Developer = {
 
 **✨ "First, solve the problem. Then, write the code." 🇲🇦**
 
-*🎯 Looking for a PFA Internship — from May 2026*
+*🎯 Looking for a PFE Internship — from October 2026*
 
 </div>
